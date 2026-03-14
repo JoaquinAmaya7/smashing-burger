@@ -1,0 +1,20 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#FFF2E2"/>
+  <circle cx="992" cy="180" r="92" fill="#F2B84B" fill-opacity="0.36"/>
+  <circle cx="180" cy="742" r="126" fill="#D94A38" fill-opacity="0.12"/>
+  <rect x="84" y="88" width="1032" height="724" rx="40" fill="#FFF9F1"/>
+  <text x="120" y="170" fill="#D94A38" font-family="Arial, sans-serif" font-size="42" font-weight="700">Bacon Burger</text>
+  <text x="120" y="222" fill="#2B2B2B" font-family="Arial, sans-serif" font-size="28">Reemplazame por tu foto cuando quieras</text>
+  <g transform="translate(164 236)">
+    <ellipse cx="436" cy="426" rx="286" ry="38" fill="#000000" fill-opacity="0.08"/>
+    <path d="M216 234C216 148 320 88 436 88C552 88 656 148 656 234H216Z" fill="#F2B84B"/>
+    <circle cx="330" cy="166" r="10" fill="#FFF2C4"/>
+    <circle cx="434" cy="146" r="10" fill="#FFF2C4"/>
+    <circle cx="542" cy="166" r="10" fill="#FFF2C4"/>
+    <rect x="208" y="234" width="456" height="22" rx="11" fill="#4D9E46"/>
+    <path d="M210 264H662C656 288 636 304 612 304H260C236 304 216 288 210 264Z" fill="#F0D553"/>
+    <path d="M236 312C260 290 298 290 322 312C346 334 384 334 408 312C432 290 470 290 494 312C518 334 556 334 580 312C604 290 642 290 666 312V368H236V312Z" fill="#B35B3D"/>
+    <rect x="194" y="340" width="484" height="66" rx="33" fill="#6D3A22"/>
+    <path d="M232 428H640C640 482 548 538 436 538C324 538 232 482 232 428Z" fill="#F2B84B"/>
+  </g>
+</svg>

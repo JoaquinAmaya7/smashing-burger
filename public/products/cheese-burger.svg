@@ -1,0 +1,19 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#FFF4DB"/>
+  <circle cx="220" cy="156" r="102" fill="#F2B84B" fill-opacity="0.3"/>
+  <circle cx="1018" cy="724" r="118" fill="#D94A38" fill-opacity="0.12"/>
+  <rect x="84" y="88" width="1032" height="724" rx="40" fill="#FFFDF7"/>
+  <text x="120" y="170" fill="#D94A38" font-family="Arial, sans-serif" font-size="42" font-weight="700">Cheese Burger</text>
+  <text x="120" y="222" fill="#2B2B2B" font-family="Arial, sans-serif" font-size="28">Carga aca la imagen del producto</text>
+  <g transform="translate(158 242)">
+    <ellipse cx="442" cy="420" rx="286" ry="38" fill="#000000" fill-opacity="0.08"/>
+    <path d="M230 224C230 144 326 84 442 84C558 84 654 144 654 224H230Z" fill="#F2B84B"/>
+    <circle cx="342" cy="158" r="10" fill="#FFF2C4"/>
+    <circle cx="436" cy="138" r="10" fill="#FFF2C4"/>
+    <circle cx="540" cy="158" r="10" fill="#FFF2C4"/>
+    <rect x="224" y="224" width="436" height="24" rx="12" fill="#4D9E46"/>
+    <path d="M216 254H668L616 324H268L216 254Z" fill="#F0D553"/>
+    <rect x="210" y="330" width="464" height="66" rx="33" fill="#7A4126"/>
+    <path d="M246 420H638C638 472 550 524 442 524C334 524 246 472 246 420Z" fill="#F2B84B"/>
+  </g>
+</svg>

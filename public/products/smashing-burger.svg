@@ -1,0 +1,20 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F6E7C8"/>
+  <circle cx="968" cy="164" r="96" fill="#F2B84B" fill-opacity="0.45"/>
+  <circle cx="214" cy="736" r="120" fill="#D94A38" fill-opacity="0.12"/>
+  <rect x="84" y="88" width="1032" height="724" rx="40" fill="#FFF8EC"/>
+  <text x="120" y="170" fill="#D94A38" font-family="Arial, sans-serif" font-size="42" font-weight="700">Smashing Burger</text>
+  <text x="120" y="222" fill="#2B2B2B" font-family="Arial, sans-serif" font-size="28">Espacio listo para tu foto real</text>
+  <g transform="translate(170 235)">
+    <ellipse cx="430" cy="430" rx="286" ry="38" fill="#000000" fill-opacity="0.08"/>
+    <path d="M210 244C210 154 314 88 430 88C546 88 650 154 650 244H210Z" fill="#F2B84B"/>
+    <circle cx="318" cy="168" r="10" fill="#FFF2C4"/>
+    <circle cx="404" cy="146" r="10" fill="#FFF2C4"/>
+    <circle cx="512" cy="168" r="10" fill="#FFF2C4"/>
+    <rect x="206" y="244" width="448" height="24" rx="12" fill="#4D9E46"/>
+    <rect x="198" y="270" width="464" height="30" rx="15" fill="#F0D553"/>
+    <rect x="182" y="304" width="496" height="66" rx="33" fill="#6D3A22"/>
+    <path d="M206 382C206 350 306 324 430 324C554 324 654 350 654 382V394C654 424 554 452 430 452C306 452 206 424 206 394V382Z" fill="#D94A38"/>
+    <path d="M234 422H626C626 476 536 532 430 532C324 532 234 476 234 422Z" fill="#F2B84B"/>
+  </g>
+</svg>
